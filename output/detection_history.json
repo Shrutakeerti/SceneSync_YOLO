@@ -1,0 +1,167 @@
+[
+  {
+    "label": "person",
+    "confidence": 0.91,
+    "coords": [
+      67,
+      40,
+      111,
+      119
+    ],
+    "timestamp": "2025-08-02 23-59-51"
+  },
+  {
+    "label": "person",
+    "confidence": 0.87,
+    "coords": [
+      142,
+      45,
+      185,
+      120
+    ],
+    "timestamp": "2025-08-02 23-59-51"
+  },
+  {
+    "label": "person",
+    "confidence": 0.85,
+    "coords": [
+      9,
+      51,
+      36,
+      121
+    ],
+    "timestamp": "2025-08-02 23-59-51"
+  },
+  {
+    "label": "person",
+    "confidence": 0.82,
+    "coords": [
+      42,
+      59,
+      67,
+      119
+    ],
+    "timestamp": "2025-08-02 23-59-51"
+  },
+  {
+    "label": "dog",
+    "confidence": 0.46,
+    "coords": [
+      107,
+      88,
+      137,
+      120
+    ],
+    "timestamp": "2025-08-02 23-59-51"
+  },
+  {
+    "label": "person",
+    "confidence": 0.91,
+    "coords": [
+      67,
+      40,
+      111,
+      119
+    ],
+    "timestamp": "2025-08-03 00-02-45"
+  },
+  {
+    "label": "person",
+    "confidence": 0.87,
+    "coords": [
+      142,
+      45,
+      185,
+      120
+    ],
+    "timestamp": "2025-08-03 00-02-45"
+  },
+  {
+    "label": "person",
+    "confidence": 0.85,
+    "coords": [
+      9,
+      51,
+      36,
+      121
+    ],
+    "timestamp": "2025-08-03 00-02-45"
+  },
+  {
+    "label": "person",
+    "confidence": 0.82,
+    "coords": [
+      42,
+      59,
+      67,
+      119
+    ],
+    "timestamp": "2025-08-03 00-02-45"
+  },
+  {
+    "label": "dog",
+    "confidence": 0.46,
+    "coords": [
+      107,
+      88,
+      137,
+      120
+    ],
+    "timestamp": "2025-08-03 00-02-45"
+  },
+  {
+    "label": "person",
+    "confidence": 0.91,
+    "coords": [
+      67,
+      40,
+      111,
+      119
+    ],
+    "timestamp": "2025-08-03 19-54-09"
+  },
+  {
+    "label": "person",
+    "confidence": 0.87,
+    "coords": [
+      142,
+      45,
+      185,
+      120
+    ],
+    "timestamp": "2025-08-03 19-54-09"
+  },
+  {
+    "label": "person",
+    "confidence": 0.85,
+    "coords": [
+      9,
+      51,
+      36,
+      121
+    ],
+    "timestamp": "2025-08-03 19-54-09"
+  },
+  {
+    "label": "person",
+    "confidence": 0.82,
+    "coords": [
+      42,
+      59,
+      67,
+      119
+    ],
+    "timestamp": "2025-08-03 19-54-09"
+  },
+  {
+    "label": "dog",
+    "confidence": 0.46,
+    "coords": [
+      107,
+      88,
+      137,
+      120
+    ],
+    "timestamp": "2025-08-03 19-54-09"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "timestamp": "2025-08-03 19-54-09",
+  "top_3_classes": [
+    [
+      "person",
+      4
+    ],
+    [
+      "dog",
+      1
+    ]
+  ],
+  "total_objects": 5
+}

@@ -1,0 +1,12 @@
+📌 Detection Report — 2025-08-03 00-02-45
+
+--------------------------------------------------
+person detected with 0.91 confidence at [67,40,111,119]
+person detected with 0.87 confidence at [142,45,185,120]
+person detected with 0.85 confidence at [9,51,36,121]
+person detected with 0.82 confidence at [42,59,67,119]
+dog detected with 0.46 confidence at [107,88,137,120]
+
+🔢 Object Count Summary:
+ - person: 4
+ - dog: 1

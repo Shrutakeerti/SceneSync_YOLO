@@ -1,0 +1,11 @@
+📊 Detection Summary
+-----------------------
+Total detections: 35
+Unique object classes: dog, person
+Top 3 most frequent objects:
+  - person: 28 times
+  - dog: 7 times
+Confidence Scores:
+  - Min: 0.46
+  - Max: 0.91
+  - Avg: 0.78
